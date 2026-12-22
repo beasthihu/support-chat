@@ -404,3 +404,28 @@ button:disabled {
     flex-wrap: wrap;
   }
 }
+/* Customer messages right, admin messages left */
+.bubble.customer {
+    align-self: flex-end;
+    margin-left: auto;
+    margin-right: 0;
+    background: #dcf8c6;
+    color: #111;
+    text-align: left;
+}
+
+/* Admin messages right on admin dashboard */
+.bubble.agent {
+    align-self: flex-end;
+    margin-left: auto;
+    margin-right: 0;
+    background: #fff3a0;
+    color: #111;
+    text-align: left;
+}
+
+/* Keep messages in vertical layout */
+#messages {
+    display: flex;
+    flex-direction: column;
+}
