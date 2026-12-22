@@ -127,7 +127,7 @@ function addMessage(message) {
 
   const bubble = document.createElement("div");
 
-  bubble.className = "bubble " + message.sender;
+   bubble.className = "bubble " + (message.sender === "agent" ? "mine" : "theirs");
   bubble.textContent = message.body;
 
   const label = document.createElement("small");
