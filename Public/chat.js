@@ -21,7 +21,7 @@ async function init() {
   }
 
   const response = await fetch(
-    "/api/customer/" + encodeURIComponent(id)
+    "/api/customer/" + encodeURIComponent(id) + "/messages"
   );
 
   if (!response.ok) {
