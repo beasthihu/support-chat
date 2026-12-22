@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>blinkit support</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="desk">
+  <header class="top">
+    <b>blinkit support</b>
+    <span>Executive workspace</span>
+  </header>
+
+  <main class="dashboard">
+    <section class="panel">
+      <div class="panelhead">
+        <div>
+          <h1>Support dashboard</h1>
+          <p>Manage customer conversations</p>
+        </div>
+      </div>
+
+      <label>Executive password
+        <input id="password" type="password" placeholder="Enter password">
+      </label>
+
+      <div class="actions">
+        <button id="login">Open dashboard</button>
+        <button class="yellow" id="create" disabled>Generate customer link</button>
+      </div>
+
+      <div id="notice" class="notice">Enter your password.</div>
+
+      <div id="newlink" class="newlink hidden">
+        <b>New customer link</b>
+        <div class="linkrow">
+          <input id="link" readonly>
+          <button id="copy">Copy</button>
+        </div>
+      </div>
+
+      <div class="chatlayout">
+        <aside>
+          <h2>Conversations</h2>
+          <div id="chats" class="chatlist">Login to load chats.</div>
+        </aside>
+        <section class="conversation">
+          <div id="selectedTitle" class="selectedtitle">Select a conversation</div>
+          <div id="messages" class="messages empty">Customer messages appear here.</div>
+          <form id="replyForm" class="composer">
+            <input id="reply" placeholder="Write a reply..." disabled>
+            <button id="send" disabled>Send</button>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/desk.js"></script>
+</body>
+</html>
