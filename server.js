@@ -79,7 +79,7 @@ io.on("connection", socket => {
     const clean = String(body || "").trim().slice(0, 2000);
     if (!clean || !chat || chat.status !== "open") return;
     const result = db.prepare("INSERT INTO messages (chat_id,sender,body) VALUES (?,?,?)").run(chatId, socket.role, clean);
-    const msg = db.prepare("SELECT id,sender,body,created_at FROM messages WHERE id=?").get(result.lastInsertRowid);
+    const msg = db.prepare("SELECT id,chat_id,sender,body,created_at FROM messages WHERE id=?").get(result.lastInsertRowid);
     io.to(chatId).emit("new_message", msg);
   });
 });
