@@ -7,7 +7,7 @@ let closed = false;
 
 function add(message) {
   const div = document.createElement("div");
-  div.className = "bubble " + message.sender;
+  div.className = "bubble " + (message.sender === "customer" ? "mine" : "theirs");
   div.textContent = message.body;
 
   $("messages").append(div);
