@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS messages (
 `);
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname, "Public")));
 
 function admin(req, res, next) {
   const supplied = req.headers["x-admin-password"];
